@@ -2,8 +2,6 @@
 
 A local business-analytics application for the Olist e-commerce PostgreSQL schema. The frontend is React + TypeScript + Vite; the API is Node.js + Express + TypeScript and connects to PostgreSQL using `pg`.
 
-> **Course requirement check:** The Part 2 handout specifies a Python/Psycopg2/Streamlit frontend. This application uses React and Express instead, so get instructor approval before submitting it for the course.
-
 ## Features
 
 - Filter analytics by purchase date and product category.
